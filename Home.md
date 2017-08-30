@@ -7,3 +7,6 @@ This is my final year project. The code for the website which I made as a final 
 # Project Output:
 ![](https://user-images.githubusercontent.com/30491030/29875558-045b049a-8db8-11e7-8f89-441d7bd580be.png)
 ![](https://user-images.githubusercontent.com/30491030/29875599-23e5e140-8db8-11e7-8416-f31b8b9ed58b.png)
+
+# Project Documentation:
+[Project Documentation.pdf](https://github.com/VirenLakum/waterUsageMonitoring/files/1263780/Smart.Water.Distribution.Using.IoT.pdf)
